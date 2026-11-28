@@ -50,3 +50,10 @@ h2 .l2{display:block;color:#fff6e2}
 .cream .note{color:#7a5236}
 .divider{height:2px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);margin:34px 60px}
 .card{background:var(--card);color:var(--brown);border-radius:10px;padding:26px 28px;border:1.5px solid #d9b873}
+/* 占位标注 */
+.todo{display:inline;border:1.5px dashed #9a6b3a;background:#f1e4c8;color:#6a3f1e;font-size:20px;font-weight:400;padding:2px 8px;margin:4px 0 0 6px;border-radius:4px;line-height:1.55}
+.todo-block{display:block;margin-top:10px;border:1.5px dashed #9a6b3a;background:#f1e4c8;color:#6a3f1e;font-size:20px;font-weight:400;padding:10px 14px;border-radius:6px;line-height:1.55;text-align:left}
+.wait{color:#b3301d;font-weight:700}
+.ph-list{display:flex;flex-direction:column;gap:16px}
+.ph-list .ph{min-height:0;padding:22px 18px}
+.ph-list .ph::before{margin-bottom:8px}
