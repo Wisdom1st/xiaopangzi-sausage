@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=750">
+<meta name="robots" content="noindex">
+<title>小胖子手工香肠 · 第一章</title>
+<style>
+@font-face{font-family:"NotoSerifSC";font-weight:400;src:url("../assets/fonts/NotoSerifSC-Regular.woff2") format("woff2");font-display:block;}
+@font-face{font-family:"NotoSerifSC";font-weight:700;src:url("../assets/fonts/NotoSerifSC-Bold.woff2") format("woff2");font-display:block;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;background:#1c1812}
+body{
+  font-family:"NotoSerifSC","Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;
+  -webkit-font-smoothing:antialiased;line-height:1.7;
+  width:750px;color:#f7f1e6;
+}
+.page{
+  position:relative;width:750px;height:750px;
+  overflow:hidden;background:#1c1812;color:#f7f1e6;
+}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.veil{
+  position:absolute;left:0;right:0;top:0;bottom:0;pointer-events:none;
+  background:
+    linear-gradient(180deg, rgba(18,12,8,.16) 0%, rgba(18,12,8,.06) 16%,
+      rgba(18,12,8,.40) 36%, rgba(18,12,8,.50) 50%, rgba(18,12,8,.26) 66%,
+      rgba(18,12,8,.08) 74%, rgba(18,12,8,0) 80%),
+    radial-gradient(120% 80% at 50% 45%, rgba(18,12,8,.12), rgba(18,12,8,.42) 70%);
+}
+.page.plain .veil{
+  background:radial-gradient(90% 80% at 50% 38%, rgba(80,52,28,.28), rgba(18,12,8,.10) 72%);
+}
+.cluster{
+  position:absolute;left:0;right:0;top:168px;
+  display:flex;flex-direction:column;align-items:center;
+  padding:0 36px;
+}
+.ornament{
+  display:flex;align-items:center;justify-content:center;gap:12px;
+  color:#e4c57a;width:100%;
+  filter:drop-shadow(0 0 1px rgba(20,12,6,.65));
+}
+.ornament .rule{
+  width:72px;height:2px;
+  background:linear-gradient(90deg, transparent, #d4b36a 14%, #f3e2b0 50%, #d4b36a 86%, transparent);
+  display:block;flex:0 0 72px;
+}
+.cloud{width:108px;height:42px;display:block;color:#e4c57a}
+.cloud-r{transform:scaleX(-1)}
+.theme-slot{
+  min-height:80px;width:100%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  margin:4px 0 2px;
+}
+.theme-slot h1{
+  font-weight:700;font-size:78px;line-height:1.28;letter-spacing:10px;
+  color:#fff;text-align:center;
+  text-shadow:0 2px 16px rgba(0,0,0,.55), 0 0 2px rgba(0,0,0,.4);
+}
+.theme-slot h1.two{font-size:56px;letter-spacing:6px;line-height:1.38}
+.pill{
+  margin-top:12px;
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:56px;padding:10px 36px;
+  border:2px solid #e4c57a;
+  box-shadow:inset 0 0 0 3px rgba(28,20,12,.55), 0 0 0 1px rgba(228,197,122,.4);
+  border-radius:40px;
+  background:rgba(22,14,8,.66);
+  color:#f3e6c4;
+  font-size:26px;font-weight:700;letter-spacing:5px;
+  line-height:1.3;white-space:nowrap;
+}
+.midline{
+  margin-top:16px;
+  font-size:26px;font-weight:700;letter-spacing:8px;
+  color:#f3e6c4;text-align:center;
+  text-shadow:0 1px 10px rgba(0,0,0,.5);
+}
+.wood{
+  position:absolute;left:0;right:0;bottom:0;height:222px;
+}
+.wood img.strip{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.wood .shade{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(10,6,4,.22), rgba(10,6,4,.08) 24%, rgba(10,6,4,.32));
+}
+.wood .goldline{
+  position:absolute;left:0;right:0;top:0;height:2px;
+  background:linear-gradient(90deg, transparent, #d4b36a 15%, #f3e2b0 50%, #d4b36a 85%, transparent);
+}
+.wood .copy{
+  position:relative;z-index:1;height:100%;
+  display:flex;flex-direction:column;align-items:center;
+  padding:28px 32px 56px;
+}
+.wood .k{
+  font-size:28px;font-weight:700;letter-spacing:10px;
+  color:#f3e6c4;line-height:1.45;text-align:center;
+}
+.wood .s{
+  margin-top:8px;
+  font-size:22px;font-weight:400;letter-spacing:4px;
+  color:#e8d5a3;line-height:1.65;text-align:center;
+}
+.ref{
+  position:absolute;left:24px;right:24px;bottom:28px;
+  z-index:2;margin:0;
+  font-size:18px;line-height:1.6;letter-spacing:2px;
+  color:#b5a48c;text-align:center;font-weight:400;
+}
+.page-tall{height:auto;overflow:visible}
+.page-tall .bg{position:absolute;inset:0;height:100%}
+.page-tall .cluster{position:relative;top:0;padding-top:56px;padding-bottom:18px}
+.page-tall .wood{position:relative;height:auto}
+.page-tall .photo-slot{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;align-items:center;
+  padding:20px 20px 64px;
+}
+.page-tall img.meat{
+  display:block;height:auto;
+  border:1px solid rgba(228,197,122,.45);
+  box-shadow:0 6px 18px rgba(0,0,0,.4);
+}
+.page-tall .miss{
+  margin:0 auto;display:flex;align-items:center;justify-content:center;
+  border:1px dashed rgba(228,197,122,.7);
+  color:#e8d5a3;background:rgba(20,12,8,.35);
+  font-size:22px;letter-spacing:4px;text-align:center;line-height:1.65;
+}
+.page-tall .ref{
+  position:relative;left:auto;right:auto;bottom:auto;
+  margin:-48px 24px 32px;
+}
+</style>
+</head>
+<body>
+<article class="page">
+  <img class="bg" src="assets/bg_yard_750.jpg" width="3000" height="3000" alt="晾晒架上悬挂的手工香肠">
+  <div class="veil" aria-hidden="true"></div>
+  <div class="cluster">
+    <div class="ornament">
+      <svg class="cloud" viewBox="0 0 180 70" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 42
+      C10 42 6 32 12 26
+      C8 18 16 12 24 16
+      C26 8 38 6 44 14
+      C50 6 66 8 70 18
+      C78 10 96 14 98 26
+      C110 24 118 34 114 44
+      C120 50 114 58 100 58
+      H36
+      C26 58 22 50 22 42 Z"/>
+    <path d="M30 54c10 6 28 8 48 8 22 0 40-2.5 52-8"/>
+  </g>
+</svg>
+      <span class="rule" aria-hidden="true"></span>
+      <span class="rule" aria-hidden="true"></span>
+      <svg class="cloud cloud-r" viewBox="0 0 180 70" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 42
+      C10 42 6 32 12 26
+      C8 18 16 12 24 16
+      C26 8 38 6 44 14
+      C50 6 66 8 70 18
+      C78 10 96 14 98 26
+      C110 24 118 34 114 44
+      C120 50 114 58 100 58
+      H36
+      C26 58 22 50 22 42 Z"/>
+    <path d="M30 54c10 6 28 8 48 8 22 0 40-2.5 52-8"/>
+  </g>
+</svg>
+    </div>
+    <div class="theme-slot" aria-hidden="true"></div>
+    <div class="ornament">
+      <span class="rule" aria-hidden="true"></span>
+      <span class="rule" aria-hidden="true"></span>
+    </div>
+    <div class="pill">黄金肥瘦比　·　控盐工艺</div>
+  </div>
+  <div class="wood">
+    <img class="strip" src="assets/wood_strip_750.jpg" width="3000" height="900" alt="">
+    <div class="shade" aria-hidden="true"></div>
+    <div class="goldline" aria-hidden="true"></div>
+    <div class="copy">
+      <div class="k">串起团圆饭</div>
+      <div class="s">匠心风味　·　一口回到记忆中的年味</div>
+    </div>
+  </div>
+  <p class="ref">图片仅供参考，请以实物为准</p>
+</article>
+</body>
+</html>
