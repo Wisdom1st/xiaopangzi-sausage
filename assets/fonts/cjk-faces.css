@@ -1,0 +1,4 @@
+/* Language-specific faces, kept in CSS so page font-family stacks can start with the title face. */
+@font-face{font-family:"MaShanZhengSC";font-weight:400;src:url(MaShanZheng.woff2) format("woff2");font-display:block;}
+@font-face{font-family:"NotoSerifSC";font-weight:400;src:url(NotoSerifSC-Regular.woff2) format("woff2");font-display:block;}
+@font-face{font-family:"NotoSerifSC";font-weight:700;src:url(NotoSerifSC-Bold.woff2) format("woff2");font-display:block;}
