@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=750">
+<meta name="robots" content="noindex">
+<title>方案B · 国风盛京箴艺 · 小胖子手工香肠</title>
+<style>
+@font-face{font-family:"NotoSerifSC";font-weight:400;src:url(assets/fonts/NotoSerifSC-Regular.woff2) format("woff2");}
+@font-face{font-family:"NotoSerifSC";font-weight:700;src:url(assets/fonts/NotoSerifSC-Bold.woff2) format("woff2");}
+@font-face{font-family:"MaShanZhengSC";font-weight:400;src:url(assets/fonts/MaShanZheng.woff2) format("woff2");}
+:root{
+  --paper:#f4ebd8;--paper2:#fbf6ec;--ink:#2a2418;--ink2:#3a3226;
+  --zhu:#9c2b1a;--line:#b7a48a;--wash:#c9bda8;--mute:#7a6b56;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#e6dcc8}
+body{width:750px;margin:0 auto;font-family:"NotoSerifSC","Noto Serif CJK SC","Songti SC",serif;font-size:26px;line-height:1.75;color:var(--ink);-webkit-font-smoothing:antialiased}
+img{display:block;width:100%}
+a{color:var(--zhu)}
+.spec{background:#fbf6ec;color:var(--ink);padding:40px 40px 36px;border-bottom:1px solid var(--line);position:relative}
+.spec::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(ellipse 70% 40% at 0% 0%, rgba(42,36,24,.06), transparent 55%),
+  radial-gradient(ellipse 40% 30% at 100% 0%, rgba(156,43,26,.05), transparent 50%)}
+.spec .kicker{font-size:20px;letter-spacing:.32em;color:var(--zhu);margin-bottom:10px}
+.spec h1{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-weight:400;font-size:48px;line-height:1.3;color:var(--ink);margin:0 0 22px;letter-spacing:.12em}
+.spec dl{display:flex;flex-direction:column;gap:18px;position:relative}
+.spec dt{font-weight:700;font-size:22px;color:var(--zhu);letter-spacing:.12em}
+.spec dd{font-size:23px;line-height:1.7;margin:6px 0 0}
+.spec .hex{font-weight:700}
+.spec .nav{margin-top:26px;font-size:22px;display:flex;flex-wrap:wrap;gap:8px 18px;position:relative}
+.spec .hint{margin-top:18px;font-size:20px;color:var(--mute);line-height:1.6;position:relative}
+.spec .mainpreview{margin-top:24px;background:var(--paper);padding:14px;border:1px solid var(--line);position:relative}
+.spec .mainpreview img{width:100%;height:auto}
+.spec .mainpreview p{text-align:center;color:var(--mute);font-size:18px;margin-top:10px;letter-spacing:.12em}
+
+.scr{width:750px;position:relative;overflow:hidden;padding:88px 56px 96px;background:
+  radial-gradient(ellipse 80% 40% at 0% 0%, rgba(42,36,24,.05), transparent 50%),
+  radial-gradient(ellipse 50% 30% at 100% 100%, rgba(42,36,24,.04), transparent 50%),
+  var(--paper);color:var(--ink)}
+.scr + .scr{border-top:none}
+.scr .frame{position:absolute;inset:28px;border:1px solid var(--line);pointer-events:none;z-index:2}
+.scr .frame::after{content:"";position:absolute;inset:6px;border:1px solid rgba(183,164,138,.55)}
+.eyebrow{text-align:center;font-size:20px;letter-spacing:.4em;color:var(--zhu);margin-bottom:16px;padding-left:.4em}
+h2{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-weight:400;font-size:60px;line-height:1.3;letter-spacing:.1em;text-align:center;color:var(--ink)}
+h2 .l1,h2 .l2{display:block}
+h2 .l2{color:var(--zhu);font-size:48px;margin-top:4px}
+#s02 h2{font-size:52px}
+#s04 h2{font-size:52px}
+.rule{display:block;margin:22px auto 28px;width:36%;height:1px;background:linear-gradient(90deg,transparent,var(--zhu),transparent)}
+.lead{text-align:center;font-size:26px;letter-spacing:.08em;color:var(--ink2);margin:0 0 28px;line-height:1.7}
+.pic{position:relative;border:1px solid var(--line);padding:8px;background:var(--paper2);z-index:1}
+.pic img{width:100%;height:400px;object-fit:cover}
+.pic.tall img{height:480px}
+.pic .cap{text-align:center;color:var(--mute);font-size:20px;letter-spacing:.1em;padding:10px 8px 4px}
+.seal{position:absolute;width:80px;height:80px;background:var(--zhu);color:#f8ead8;font-family:"MaShanZhengSC","NotoSerifSC",serif;font-size:34px;line-height:1;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-6deg);border-radius:4px;box-shadow:0 2px 8px rgba(80,20,10,.25);z-index:3}
+.seal::after{content:"";position:absolute;inset:5px;border:1.5px solid rgba(248,234,216,.85);border-radius:2px}
+.pts{margin:8px auto 0;max-width:600px;display:flex;flex-direction:column;gap:18px}
+.pt{display:flex;gap:18px;align-items:flex-start;font-size:26px;line-height:1.65}
+.pt b{flex:none;width:8px;height:8px;margin-top:16px;background:var(--zhu);border-radius:50%}
+.steps{display:flex;flex-direction:column;gap:0;margin-top:8px;border-top:1px solid var(--line)}
+.steps div{display:flex;gap:22px;align-items:flex-start;padding:22px 4px;border-bottom:1px solid var(--line);font-size:26px;line-height:1.65}
+.steps em{flex:none;font-style:normal;font-family:"MaShanZhengSC","NotoSerifSC",serif;font-size:36px;color:var(--zhu);width:48px;line-height:1.2}
+.ing{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px;margin-top:8px}
+.ing div{border:1px solid var(--line);background:var(--paper2);padding:12px 22px;font-size:24px;letter-spacing:.08em;color:var(--ink)}
+.card{margin-top:32px;text-align:center;font-size:24px;color:var(--mute);letter-spacing:.06em;line-height:1.7}
+.row2{display:flex;gap:20px}
+.row2 .pic{flex:1;min-width:0}
+.row2 .pic img{height:260px}
+.sideword{position:absolute;left:14px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;letter-spacing:.4em;font-size:18px;color:rgba(42,36,24,.28);z-index:2;pointer-events:none;font-family:"MaShanZhengSC","NotoSerifSC",serif}
+
+/* hero */
+#s01{padding:72px 48px 56px;min-height:0}
+#s01 .title{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-weight:400;font-size:96px;line-height:1.12;letter-spacing:.14em;text-align:center;color:var(--ink);margin-top:8px}
+#s01 .title span{display:block}
+#s01 .subline{text-align:center;font-weight:700;color:var(--zhu);letter-spacing:.2em;margin-top:18px;font-size:30px}
+#s01 .ptshero{margin:8px auto 28px;text-align:center;display:flex;flex-direction:column;gap:10px;color:var(--ink2);letter-spacing:.1em;font-size:24px;line-height:1.5}
+#s01 .photo{position:relative;z-index:1}
+#s01 .photo img{height:420px;object-position:50% 55%}
+#s01 .seal{right:64px;bottom:86px}
+#s01 .hnote{text-align:center;color:var(--mute);letter-spacing:.12em;margin-top:14px;font-size:18px;position:relative;z-index:1}
+
+#s02 .seal{right:52px;top:52px}
+#s03 .seal{right:52px;top:52px}
+#s04 .seal{right:52px;top:52px}
+#s05 .seal{right:52px;top:52px}
+</style>
+</head>
+<body>
+
+<header class="spec">
+  <div class="kicker">风格方案 B · 示意样张</div>
+  <h1>国风 · 盛京箴艺</h1>
+  <dl>
+    <div>
+      <dt>整体色调</dt>
+      <dd>宣纸米底，淡墨晕染，朱砂印点睛。宣纸 <span class="hex">#F4EBD8</span> / <span class="hex">#FBF6EC</span>，墨色 <span class="hex">#2A2418</span>，朱砂 <span class="hex">#9C2B1A</span>，淡墨线 <span class="hex">#B7A48A</span> / <span class="hex">#C9BDA8</span>，辅助灰褐 <span class="hex">#7A6B56</span>。不用深木底，照片保留自然光。</dd>
+    </div>
+    <div>
+      <dt>字体风格</dt>
+      <dd>首屏与栏目标题一律马善政毛笔字，正文思源宋，字距略松，段落之间留白更大。分隔只用间隔号「·」。一枚朱文方印点题，不用金色大字压图。</dd>
+    </div>
+    <div>
+      <dt>首屏构图</dt>
+      <dd>宣纸底、细墨双线框。上方从容放下毛笔标题、朱红副标题与三条卖点；下半幅是自然光里的竹蒸笼成品图，不压暗角。右下朱文印「切拌」，只点切割和拌料这两道手工。原图偏低清，仅供看版式。</dd>
+    </div>
+    <div>
+      <dt>屏幕节奏</dt>
+      <dd>手艺到信息：首屏（手艺见面）→ 原料 → 做法（切拌与晒制）→ 吃法 → 产品信息。按家常手艺的叙事来排，不写未经核实的传承年限。下面是五屏样张，不是完整上架长图。</dd>
+    </div>
+  </dl>
+  <div class="nav">
+    <a href="compare.html">对照页</a>
+    <a href="style_a.html">方案A 深色切片</a>
+    <a href="hero.html">已交审稿的首屏</a>
+    <a href="index.html">详情页第二稿</a>
+  </div>
+  <p class="hint">文案已按审稿意见修改：副标题作「当日鲜猪腿肉制作」；不重复「只选 / 只用猪腿肉」；手工只写「手工切拌」。</p>
+  <figure class="mainpreview">
+    <img src="export/style_b_main_800.jpg" width="800" height="800" alt="方案B 主图 800乘800：宣纸底，竹蒸笼自然光">
+    <p>主图 800×800 · 方案B</p>
+  </figure>
+</header>
+
+<!-- 01 首屏 -->
+<section class="scr" id="s01" data-name="01_首屏">
+  <div class="frame"></div>
+  <div class="sideword">天目湖</div>
+  <p class="eyebrow">手 艺</p>
+  <h2 class="title"><span>小胖子</span><span>手工香肠</span></h2>
+  <p class="subline">当日鲜猪腿肉制作</p>
+  <div class="rule"></div>
+  <div class="ptshero">
+    <div>早上7点前到厂 · 不用隔夜肉</div>
+    <div>不用冻肉 · 不加淀粉</div>
+    <div>2肥8瘦 · 手工切拌</div>
+  </div>
+  <div class="photo pic">
+    <img src="assets/img/steamer_clean.jpg" alt="竹蒸笼里的整根与切片香肠，自然光，配绿叶">
+    <div class="seal">切拌</div>
+  </div>
+  <p class="hnote">示意图，待重拍原图</p>
+</section>
+
+<!-- 02 原料 -->
+<section class="scr" id="s02" data-name="02_原料">
+  <div class="frame"></div>
+  <div class="seal">鲜肉</div>
+  <p class="eyebrow">原 料</p>
+  <h2><span class="l1">当日鲜猪腿肉制作</span><span class="l2">早上7点前到厂</span></h2>
+  <div class="rule"></div>
+  <p class="lead">不用隔夜肉 · 不用冻肉 · 不加淀粉</p>
+  <div class="pic tall">
+    <img src="assets/img/pork_raw.jpg" alt="猪腿鲜肉原切，示意图" style="object-position:50% 42%">
+    <div class="cap">示意图，待重拍原图</div>
+  </div>
+  <div class="pts">
+    <div class="pt"><b></b><div>当日鲜猪腿肉制作。</div></div>
+    <div class="pt"><b></b><div>早上7点前到厂 · 不用隔夜肉。</div></div>
+    <div class="pt"><b></b><div>不用冻肉 · 不加淀粉。</div></div>
+  </div>
+</section>
+
+<!-- 03 做法 -->
+<section class="scr" id="s03" data-name="03_做法">
+  <div class="frame"></div>
+  <div class="seal">切拌</div>
+  <p class="eyebrow">做 法</p>
+  <h2><span class="l1">2肥8瘦</span><span class="l2">手工切拌</span></h2>
+  <div class="rule"></div>
+  <div class="row2">
+    <div class="pic">
+      <img src="assets/img/worker_cutting.jpg" alt="案板上切肉拌料，后方是晾晒中的香肠" style="object-position:50% 35%">
+      <div class="cap">切拌现场</div>
+    </div>
+    <div class="pic">
+      <img src="assets/img/drying_rack.jpg" alt="木架上自然晾晒的香肠" style="object-position:50% 40%">
+      <div class="cap">晒制约10天</div>
+    </div>
+  </div>
+  <p class="card">示意图，待重拍原图</p>
+</section>
+
+<!-- 04 吃法 -->
+<section class="scr" id="s04" data-name="04_吃法">
+  <div class="frame"></div>
+  <div class="seal">吃法</div>
+  <p class="eyebrow">吃 法</p>
+  <h2><span class="l1">温水泡约30分钟</span><span class="l2">蒸或煮约30分钟</span></h2>
+  <div class="rule"></div>
+  <div class="pic">
+    <img src="assets/img/hero_plate.jpg" alt="白盘中摆好的香肠切片，配绿叶与黄花" style="object-position:50% 70%">
+    <div class="cap">示意图，待重拍原图</div>
+  </div>
+  <div class="steps">
+    <div><em>泡</em><span>温水泡约30分钟。</span></div>
+    <div><em>熟</em><span>蒸或煮约30分钟。食用前请充分加热熟透。</span></div>
+    <div><em>吃</em><span>可炒时蔬或做腊肉饭。炒饭、腊肉饭成品实拍待补。</span></div>
+  </div>
+</section>
+
+<!-- 05 产品信息 -->
+<section class="scr" id="s05" data-name="05_产品信息">
+  <div class="frame"></div>
+  <div class="seal">配料</div>
+  <p class="eyebrow">信 息</p>
+  <h2><span class="l1">产品信息</span><span class="l2">配料如实写上</span></h2>
+  <div class="rule"></div>
+  <div class="pic">
+    <img src="assets/img/pack_bag.jpg" alt="真空袋包装的小胖子手工香肠" style="object-position:50% 50%;height:320px">
+    <div class="cap">包装实拍 · 示意图，待重拍原图</div>
+  </div>
+  <p class="lead" style="margin-top:32px">配料</p>
+  <div class="ing">
+    <div>猪腿鲜肉</div>
+    <div>白砂糖</div>
+    <div>食用盐</div>
+    <div>味精</div>
+    <div>料酒</div>
+    <div>天然肠衣</div>
+    <div>香辛料</div>
+  </div>
+  <div class="card">晒制约10天。生产许可证号、执行标准、净含量、厂址与电话：待提供后再写入。</div>
+</section>
+
+</body>
+</html>
