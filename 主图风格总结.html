@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>小胖子手工香肠 · 主图风格总结</title>
+<style>
+@font-face{font-family:"NotoSerifSC";font-weight:400;src:url(assets/fonts/NotoSerifSC-Regular.woff2) format("woff2");}
+@font-face{font-family:"NotoSerifSC";font-weight:700;src:url(assets/fonts/NotoSerifSC-Bold.woff2) format("woff2");}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#f4eee4}
+body{font-family:"NotoSerifSC","Noto Serif CJK SC","Songti SC",serif;color:#2a2418;line-height:1.75;-webkit-font-smoothing:antialiased;max-width:820px;margin:0 auto;padding:32px 22px 48px;background:#f4eee4}
+h1{font-weight:700;font-size:30px;line-height:1.35;color:#3d5d4c;margin:0 0 12px}
+h2{font-weight:700;font-size:22px;line-height:1.4;color:#3d5d4c;margin:32px 0 12px}
+h3{font-weight:700;font-size:18px;line-height:1.4;color:#5a4e3c;margin:22px 0 8px}
+p,li{font-size:16px;color:#2a2418}
+p{margin:0 0 12px}
+.kicker{font-size:14px;letter-spacing:.2em;color:#8a6a2a;margin-bottom:8px}
+.lead,.note{color:#5a4e3c}
+.nav{margin:0 0 22px;font-size:15px;display:flex;flex-wrap:wrap;gap:8px 16px}
+a{color:#9c2b1a}
+ul,ol{margin:0 0 14px 1.3em}
+li{margin:0 0 6px}
+table{border-collapse:collapse;width:100%;margin:8px 0 16px;font-size:15px}
+th,td{border:1px solid #d4c4a8;padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#efe6d4}
+.box{background:#fffdf8;border:1px solid #d4c4a8;padding:16px 18px;margin:12px 0 0}
+.sources{font-size:15px}
+hr{border:0;border-top:1px solid #d4c4a8;margin:28px 0}
+</style>
+</head>
+<body>
+<p class="nav">
+  <a href="main_sketch.html">主图结构草图</a>
+  <a href="main_abc.html">上一轮 A / B / C 对照</a>
+  <a href="compare.html">风格对照</a>
+  <a href="主图风格总结.md">本页 Markdown</a>
+</p>
+<p class="kicker">主图调研 · 2026-11-30</p>
+<h1>小胖子手工香肠 · 主图风格总结</h1>
+<p class="lead">只写能查到或能直接观察到的事实，每条附来源。看不到的构图不编造。本页不转载他人商品原图。</p>
+
+<h2>1. 平台规则（上架必须先满足）</h2>
+<h3>1.1 微信小店 / 视频号橱窗</h3>
+<p>这是本项目的上架平台。官方《视频号橱窗「一级类目 - 食品饮料」类目管理规则》（修订日期写明为 2024-09-02）规定：</p>
+<ul>
+  <li>主图不少于 4 张。</li>
+  <li>第 1 张须为正面商品实物图；内容须与商品标题一致；图中可包含说明，包括但不限于品牌、商品名称、规格型号。</li>
+  <li>第 2～4 张须包含其他角度实物图、外包装展示、食品标识标签实拍；标签文字须清晰可见；国产商品须展示完整中文标签。</li>
+</ul>
+<p class="sources">来源：<a href="https://store.weixin.qq.com/chengzhang/webdoc/wiki/6243/6eefe77226b21db0/growth_center_rule_for_store">食品饮料类目管理规则</a></p>
+<p>同一套官方类目规则，以及玩具等类目规则里，还反复出现：主图须为商品实物图，完整正面展示，图片清晰、颜色真实、<strong>不能虚化</strong>，亮度充足，可直接看清商品主体。</p>
+<p class="sources">来源：上条食品规则；另见 <a href="https://store.weixin.qq.com/chengzhang/webdoc/wiki/6935/2b21349541385582/growth_center_platform_notice">玩具乐器类目规则中的主图条款</a>（同类表述，便于对照）。</p>
+<p>开放平台「添加商品」接口（文档最近编辑于 2026-10-22）还写明：</p>
+<ul>
+  <li><code>head_imgs</code>（主图）最少 3 张，<strong>食品饮料和生鲜类目最少 4 张</strong>，最多 9 张，不得重复。</li>
+  <li>「无形状尺寸要求，最终在商详页会显示为正方形」。</li>
+  <li>可选 <code>white_bg_imgs</code>：纯色底图，最多 1 张，比例 1:1；可选 3:4 竖图 1 张。</li>
+  <li>详情图最少 1 张、最多 50 张；食品饮料和生鲜最少 3 张。</li>
+</ul>
+<p class="sources">来源：<a href="https://developers.weixin.qq.com/doc/store/shop/API/channels-shop-product/shop/api_addproduct.html">微信开放文档 · 添加商品</a></p>
+<p class="note">微信小店规则中心列出《微信小店商品信息发布规范》（条目日期 2026-03-03），见 <a href="https://store.weixin.qq.com/chengzhang/rule/shop/2/9">规则中心</a>。本次未能打开该规范的全文官方页，故不以第三方转载为准，只引用已打开的食品类目规则和开放平台文档。</p>
+
+<h3>1.2 亚马逊主图要求（国际常见做法，不是微信规则）</h3>
+<p>亚马逊官方帮助条目 <a href="https://sellercentral.amazon.com/help/hub/reference/external/G1881?locale=en-US">Product image requirements（G1881）</a> 存在，但本次打开时未能读到正文（需登录）。以下转述来自亚马逊工作人员在 Seller Forums 的说明，与客服引用的指南条文一致：</p>
+<ul>
+  <li>主图须为白底，RGB 255, 255, 255。</li>
+  <li>只展示在售商品本身，不要文字、标识、水印；不要用图示或插画代替实物。</li>
+  <li>商品须占画面 85% 或以上。</li>
+  <li>长边建议至少 1000 像素，以便放大预览。</li>
+  <li>其余图位可放生活场景、细节和卖点说明图。</li>
+</ul>
+<p class="sources">来源：<a href="https://sellercentral.amazon.com/seller-forums/discussions/t/932a3e7b-ba4e-4383-99ab-142149087754">Manny_Amazon，Prime Day Prep</a>；同内容亦见于 <a href="https://sellercentral.amazon.com/seller-forums/discussions/t/4b2bc231-3e5d-491a-b2fb-1a9138ed8c4b">Amazon Selling Partner Support 引用的上传指南</a>。</p>
+<p>这是亚马逊站内规则，不能直接当成微信小店的强制条款。对小胖子的借鉴主要是：<strong>主体要足够大，背景要让开。</strong> 微信并不要求白底，也不禁止适当文字说明。</p>
+
+<h3>1.3 天猫 / 淘宝</h3>
+<p>网上有不少「白底图、主体约占 60%–80%」的整理，但本次没有打开可直接引用的天猫或淘宝官方规则原文页，因此不把第三方文章当作官方规定。</p>
+
+<hr>
+<h2>2. 国际香肠、肉制品品牌</h2>
+<h3>2.1 Johnsonville</h3>
+<p>官网产品页以包装实物图作为主视觉。以 <a href="https://johnsonville.com/products/original-bratwurst/">Original Brats 产品页</a> 所用官方图为例（正方形，约 1200×1200）：画面几乎被整盘包装占满，托盘外没有复杂场景；包装标签上另有一张「面包夹烤肠」的熟食小图。商品主体是包装特写，食欲图印在包装上，而不是再铺一层乱背景。</p>
+<p>2016 年包装更新时，品牌和设计方公开说过：按品类做色彩分区；包装照片改为展示「香肠出现在一餐里」的烹饪/食谱摄影；设计方写明做过「更丰富的美食摄影」和一批食谱与产品照片。需要说明：这不是 2026 年新改版。DuPuis 项目页网址虽带 2026，正文写的是十多年后该架构仍在使用。</p>
+<p class="sources">来源：<a href="https://johnsonville.com/products/original-bratwurst/">官网产品页</a>；<a href="https://canadiangrocer.com/johnsonville-reveals-updated-packaging">Canadian Grocer（2016-11-03）</a>；<a href="https://strategyonline.ca/2016/11/02/johnsonville-debuts-refreshed-branding/">Strategy（2016-11-02）</a>；<a href="https://braque.ca/en/realisations/packaging-and-branding-development-johnsonville/">Braque 作品说明</a>；<a href="https://www.dupuisgroup.com/project-johnsonville-2026">DuPuis 项目页</a>。</p>
+<p>未见该品牌公开说明其电商主图用 AI 生成。能核实的做法是实拍包装图加实拍美食摄影。</p>
+
+<h3>2.2 Hillshire Farm</h3>
+<p>官网有熏肠、夏日香肠等产品页，例如 <a href="https://www.hillshirefarm.com/products/smoked-sausages/00044500200706">Smoked Sausage Family Pack</a>、<a href="https://www.hillshirefarm.com/products/summer-sausages/00044500331875">Summer Sausage</a>。从官网可访问的 <a href="https://www.hillshirefarm.com/content/dam/final/hillshire/retail/channel/web/products/images/beef-summer-sausage-00044500333268-19oz-881x642.png">Beef Summer Sausage 包装图</a> 看，是白底、居中的包装特写，周围没有道具；标签上有切片和奶酪的小图。同一站点还提供烤肉肠配蔬菜等菜谱照片，作为使用场景配图，不是白底包装主图。</p>
+
+<h3>2.3 Oscar Mayer、Hormel</h3>
+<p>Oscar Mayer 有官方产品页，如 <a href="https://www.oscarmayer.com/products/00044700007839-smokies-hardwood-smoked-sausage-hot-dogs">Smokies Hardwood Smoked Sausage Hot Dogs</a>。本次未能稳定下载到可核验构图的产品主图，故不描写其画面。</p>
+<p>Hormel 能查到餐饮渠道产品页，如 <a href="https://www.hormelfoodservice.com/services/print.php?product=692">HORMEL Smoked Sausage Loop</a>，属于面向餐饮客户的资料，不能直接当成零售电商主图。零售主图构图本次未核验，不编造。</p>
+
+<hr>
+<h2>3. 国内品牌</h2>
+<h3>3.1 双汇、金锣、皇上皇</h3>
+<p>以下官方入口可以确认存在，但京东、天猫店铺页本次未能完整、稳定地读取当前主图画面，<strong>故不描写它们的构图、占比或用色</strong>：</p>
+<ul>
+  <li><a href="https://shuanghui.jd.com/">双汇官方旗舰店（京东）</a></li>
+  <li><a href="https://mall.jd.com/index-1000619199.html">金锣肉制品京东自营旗舰店</a></li>
+  <li><a href="https://mall.jd.com/index-19375213.html">皇上皇腊肠旗舰店（京东）</a></li>
+  <li><a href="https://www.gzhsh.com/">皇上皇集团官网</a></li>
+</ul>
+<p>皇上皇官网可以打开，本次从官网取到的材料不足以作为电商主图样本，不能据此总结其主图风格。</p>
+
+<h3>3.2 杨博士（项目中已保存的小红书商品主图）</h3>
+<p>来源：项目目录 <code>xhs/main_01.png</code> 至 <code>main_10.png</code>，均为 800×800。以下是对这些样张的直接观察，不转载原图，也不写成对方的官方设计说明。</p>
+<ul>
+  <li><strong>首张偏「信息主图」。 </strong>整肠和切片放在木盘上，占画面中心很大一块；周围有辣椒、竹篮等道具，但产品仍是视觉中心。顶部有品牌横条，下部有绿色色块和深色卖点条；左侧有人物抠图。光线偏亮、暖，肠体纹理清楚。这是实拍食物加后期排版（含人物抠图），不是单张未修的原片。</li>
+  <li><strong>后续几张更干净、主体更大。</strong>如筷子夹起的切片特写、白盘盛开的切片、竹篮或黑盘上的整肠。食物往往占到画面一半以上，背景是虚化的深色、木桌或浅色留白框，不跟切片抢。标题多放在上方较空的区域，字少，不盖住主体。</li>
+  <li><strong>色彩与光影。</strong>肠体红白分明，衬以木色、米白或深暖背景；卖点条常用绿、深褐或金字。特写里高光在切面和肠衣上，盘子和桌面的影子方向一致，看起来是同一套灯光，不像后贴上去的。</li>
+  <li><strong>做法判断（只就画面而言）：</strong>食物本身是实拍；首张还有抠图人物和多层文字，属于设计合成。未见、也不宣称这些图是 AI 生成。</li>
+</ul>
+
+<hr>
+<h2>4. 能归纳出的方法（有出处才写）</h2>
+<table>
+  <thead><tr><th>做法</th><th>能核实的内容</th><th>来源</th></tr></thead>
+  <tbody>
+    <tr><td>实拍</td><td>微信食品规则要求正面实物图、标签实拍；Johnsonville、Hillshire 官网可见包装实拍和美食/菜谱摄影；杨博士样张中的肠、切片、摆盘是实拍风格。</td><td>第 1–3 节来源</td></tr>
+    <tr><td>合成 / 后期排版</td><td>微信允许在实物图上加品牌、名称、规格等说明；杨博士首张可见人物抠图和多层色块文字。国际品牌则常见把食谱小图印在包装上，电商主视觉仍是包装特写。</td><td>微信食品规则；杨博士样张；Johnsonville / Hillshire 包装图</td></tr>
+    <tr><td>AI</td><td>本次没有查到上述品牌公开说「主图用 AI 生成」。不能把 AI 写成已证实的行业常规做法。</td><td>无来源，故不写</td></tr>
+  </tbody>
+</table>
+
+<hr>
+<h2>5. 技能库核对</h2>
+<p>技能库路径：<code>/home/box/agent-data/workflows</code>。本次检索了各 <code>SKILL.md</code> 中与主图、电商、排版、出图、构图相关的表述，并通读了指定技能。<strong>库里没有专门的「电商主图」技能。</strong></p>
+
+<h3>5.1 指定要看的技能</h3>
+<p><strong>ppt / 盛京箴艺（默认课件风格）。</strong>能复用：简体 SC 字体、<code>lang="zh-CN"</code>、字形自查、图片先压缩，不要另起一套未经约定的视觉系统。不能直接当主图用：它是课件主题（霞鹜文楷 + 思源宋/黑），不是商品主图版式。本项目标题已约定用马善政，不要改成课件默认的文楷标题。</p>
+<p><strong>单页海报网页排版（skill-1795573463112）。</strong>能复用在本总结页、对照页：行距约 1.6–1.8，中间不要撑出大块空白，底部留适度边距，发布后用 curl 确认 200。不能直接当主图用：它管的是手机竖屏海报网页，不是 800×800 商品图。</p>
+<p><strong>课程介绍文案修改偏好（skill-1794993497812）。</strong>能复用写作用法：只写已经确定的事，用词直接，不额外许诺，前后说法一致。不能直接当主图用：它针对课程介绍，不规定构图和光线。主图禁用词以已确认的审稿为准。</p>
+<p><strong>中文字形自查（skill-1794384003427）。</strong>必须复用：HTML 写 <code>lang="zh-CN"</code>，用思源 SC 专用字体并放在 font-family 前面；出图用 SC 专用 OTF，不用 TTC 默认 index 0；交付前跑检查脚本，并对照易错字表。</p>
+
+<h3>5.2 相关、但不是电商主图技能</h3>
+<table>
+  <thead><tr><th>技能</th><th>能否复用</th></tr></thead>
+  <tbody>
+    <tr><td>课件公开链接发布</td><td>能：给聪伟看的页要发 GitHub Pages 公开链接，先 pull --rebase，curl 确认 200，不发本地附件。</td></tr>
+    <tr><td>课件资源汇总页</td><td>能借鉴「一页把来源和缺口列清、不编造」。该技能步骤是为书画资源库准备的。本次风格总结按任务要求直接发布。</td></tr>
+    <tr><td>资料搜索与存档</td><td>能：查资料要带来源，授权不清的图不作主图。</td></tr>
+    <tr><td>讲画画面核对</td><td>能借鉴：先写看见的，再写解释，引用能回到出处。用于描写杨博士样张和官网包装图。</td></tr>
+    <tr><td>短视频 / 促销帖 / 多平台发布</td><td>不能当主图技能。</td></tr>
+  </tbody>
+</table>
+<p>结论：没有现成的电商主图出图技能可套用。主图仍要按平台规则、已确认文案、杨博士样张的可观察结构，以及本项目的字体和发布规范来做。</p>
+
+<hr>
+<h2>6. 可用于小胖子香肠的规则（7 条）</h2>
+<ol>
+  <li><strong>第一张必须是能看清的实物正面图。</strong>食品类至少 4 张、互不重复；后面几张要准备包装、其他角度和标签实拍。来源：微信食品类目规则、添加商品接口。</li>
+  <li><strong>切片或成品要占画面主要位置，背景让开。</strong>微信要求不能虚化、亮度足够、一眼看清主体。亚马逊主图「商品占 85% 以上」不是微信强制条款，但说明国际电商也把「主体够大」当作硬条件。上一轮「背景太乱、主体不突出」正是违反了这条。</li>
+  <li><strong>文字收到一条顶栏里，不要撒在产品上。</strong>微信允许适当加品牌、名称、规格；结合杨博士更干净的几张主图，以及本次已定的结构：顶上一排亮横栏，左标题「小胖子手工香肠」，右卖点「只用腿肉·不加淀粉」。不要写「零添加」「无添加」「纯」「100%」。</li>
+  <li><strong>背景用浅、净、不抢的底。</strong>国际品牌官网产品图常见白底或空底包装特写；杨博士后续主图用浅框、木桌或虚化背景，产品仍然最亮、最大。不要再用满幅清晰的复杂晒场当第一视觉。</li>
+  <li><strong>能实拍就实拍；若要抠图或叠字，光线和投影必须跟盘子、桌面一致。</strong>杨博士特写里影子方向统一；上一轮「盘子像贴上去」就是光影不接。未见可靠来源支持用 AI 顶替实物主图；微信要求的是实物图。</li>
+  <li><strong>色彩为食物服务。</strong>把肠体的红与脂肪的白拍清楚；衬底用米白、浅暖或浅木色；顶栏用对比明确的色块，保证缩成方形小图时标题和卖点仍可读。</li>
+  <li><strong>先对结构，再做精细渲染。</strong>微信商详页主图按正方形显示，接口不强制像素边长；可另传 1:1 纯色底图。在结构、主体和文案没定前，不必做精修母版。</li>
+</ol>
+
+<hr>
+<h2>7. 这次没核验到的缺口</h2>
+<ul>
+  <li>双汇、金锣、皇上皇、Oscar Mayer 的零售电商主图构图，以及 Hormel 零售（非餐饮渠道）主图。</li>
+  <li>天猫 / 淘宝官方主图、白底图规则原文。</li>
+  <li>《微信小店商品信息发布规范》全文官方页（规则中心有条目，正文未打开）。</li>
+  <li>亚马逊 G1881 帮助正文（需登录；现有条文来自官方人员在论坛中的复述）。</li>
+</ul>
+<p class="note">文案只用已确认的规范，不把国际品牌包装上的绝对化用语搬到小胖子主图里。</p>
+</body>
+</html>
