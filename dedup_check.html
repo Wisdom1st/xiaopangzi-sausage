@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>第二稿详情页去重对照，以及「手工切半」查找结果</title>
+<style>
+@font-face{font-family:"NotoSerifSC";font-weight:400;src:url(assets/fonts/NotoSerifSC-Regular.woff2) format("woff2");}
+@font-face{font-family:"NotoSerifSC";font-weight:700;src:url(assets/fonts/NotoSerifSC-Bold.woff2) format("woff2");}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#f4eee4}
+body{font-family:"NotoSerifSC","Noto Serif CJK SC","Songti SC",serif;color:#2a2418;line-height:1.75;max-width:1100px;margin:0 auto;padding:28px 20px 56px;-webkit-font-smoothing:antialiased}
+h1{font-weight:700;font-size:28px;line-height:1.35;color:#3d5d4c;margin:0 0 12px}
+h2{font-weight:700;font-size:22px;color:#3d5d4c;margin:28px 0 10px}
+h3{font-weight:700;font-size:18px;color:#5a4e3c;margin:18px 0 8px}
+.kicker{font-size:14px;letter-spacing:.2em;color:#8a6a2a;margin-bottom:8px}
+.lead,.note,figcaption{color:#5a4e3c}
+.nav{margin:0 0 18px;font-size:15px;display:flex;flex-wrap:wrap;gap:8px 16px}
+a{color:#9c2b1a}
+p,li{font-size:16px;margin:0 0 10px}
+ul,ol{margin:0 0 12px 1.25em}
+table{width:100%;border-collapse:collapse;background:#fffdf8;font-size:14px;line-height:1.55;margin:12px 0 20px}
+th,td{border:1px solid #d4c4a8;padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#efe4cc;font-weight:700}
+.dup{color:#9c2b1a;font-weight:700}
+.ok{color:#3d5d4c}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 18px}
+@media(max-width:700px){.pair{grid-template-columns:1fr}}
+figure{margin:0;background:#fff;border:1px solid #d4c4a8;padding:8px}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:13px;margin-top:6px;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:12px 0}
+.mark{font-size:13px;color:#8a6a2a}
+</style>
+</head>
+<body>
+<p class="nav">
+  <a href="index.html">第二稿长图页</a>
+  <a href="export/detail_long_750w.jpg">去重后长图</a>
+  <a href="detail/index.html">分屏目录</a>
+  <a href="export/boil_frame.jpg">v3 浸泡帧</a>
+</p>
+<p class="kicker">第二稿去重 · 对照表</p>
+<h1>详情页去重对照，以及「手工切半」查找结果</h1>
+<p class="lead">对象是第二稿 <a href="index.html">index.html</a> 和 750 宽长图。文案没有改。重复按内容判断：同一张原图的不同裁切也算重复。感知哈希之外，也对照了邮件原图和人工目视。</p>
+
+<h2>顶部主图和「当日鲜」是不是同一张？</h2>
+<p><strong>是同一张原图的不同裁切。</strong> 首屏 <code>n1130_hero_hang.jpg</code> 和「当日鲜猪腿肉」屏 <code>n1130_product_hang.jpg</code> 都来自 2026-11-30（台北时间）中午 12:10 那封「香肠设计」邮件的附件 image0.jpeg（5712×4284）。只是裁切范围不同。另外，第 04 屏近景又用了同一份 <code>n1130_product_hang.jpg</code>，等于把「当日鲜」那张又贴了一次。</p>
+<p>去重后：首屏仍用 image0；「当日鲜」图位改为待补拍（合格图里没有生猪腿肉）；第 04 屏近景改为 image12 的局部，不再用 image0。</p>
+
+<h2>改前每一处用图（含是否重复）</h2>
+<table>
+<thead><tr><th>屏</th><th>位置</th><th>当时文件</th><th>源文件 / 内容</th><th>是否重复</th></tr></thead>
+<tbody>
+<tr><td>01 首屏</td><td>主图</td><td>n1130_hero_hang.jpg</td><td>邮件 image0.jpeg 的晾晒特写裁切</td><td>原图与 02、04 近景相同</td></tr>
+<tr><td>02 当日鲜猪腿肉</td><td>主图</td><td>n1130_product_hang.jpg</td><td>同一张 image0.jpeg 的另一裁切</td><td class="dup">与首屏同一原图；文件又被 04 近景原样再用</td></tr>
+<tr><td>03 手工切拌</td><td>左：切拌</td><td>worker_cutting.jpg</td><td>旧长图「制作环境 / 手工加工原材」裁切，长边不足 3000</td><td>不是与其他屏重复，但不是合格原图，已标待补拍</td></tr>
+<tr><td>03 手工切拌</td><td>右：灌制</td><td>machine_filling.jpg</td><td>旧长图灌肠机裁切，长边不足 3000</td><td>不是合格原图</td></tr>
+<tr><td>04 自然风干</td><td>上：全景</td><td>n1130_drying_yard.jpg</td><td>邮件 image12.jpeg 厂区晒架</td><td>原图独立，与 image0 不是同一张</td></tr>
+<tr><td>04 自然风干</td><td>下：近景</td><td>n1130_product_hang.jpg</td><td>与 02 完全同一文件，来自 image0</td><td class="dup">与 02 文件相同，与首屏同一原图</td></tr>
+<tr><td>05 配料表</td><td>切片</td><td>slices_close.jpg</td><td>旧长图「商品细节」摆盘切片裁切（二次压缩，疑似旧稿拼图来源）</td><td>与旧长图首屏/细节为同一套切片图，不能再用</td></tr>
+<tr><td>06a 吃法上</td><td>左：四季豆炒</td><td>n1130_dish_beans.jpg</td><td>邮件 image4.jpeg</td><td class="ok">不重复</td></tr>
+<tr><td>06a 吃法上</td><td>右：芦笋百合炒</td><td>n1130_dish_asparagus.jpg</td><td>邮件 image2.jpeg</td><td class="ok">不重复（image3 西芹百合未用）</td></tr>
+<tr><td>06a 吃法上</td><td>清水煮成品</td><td>无图，待补拍</td><td>—</td><td>—</td></tr>
+<tr><td>06b 吃法下</td><td>炒饭</td><td>n1130_dish_friedrice.jpg</td><td>邮件 image6.jpeg（image5 是同一盘饭的手持角度，未用）</td><td class="ok">不重复</td></tr>
+<tr><td>06b 吃法下</td><td>蒸笼整肠</td><td>steamer_clean.jpg</td><td>旧长图蒸笼裁切，已标待补拍</td><td>不是合格原图</td></tr>
+<tr><td>06b 吃法下</td><td>蒸笼切片</td><td>steamer_dark.jpg</td><td>旧长图蒸笼切片裁切，已标待补拍</td><td>不是合格原图</td></tr>
+<tr><td>07 待提供证明</td><td>—</td><td>无图</td><td>—</td><td>—</td></tr>
+<tr><td>08a 产品信息</td><td>—</td><td>无图</td><td>—</td><td>—</td></tr>
+<tr><td>08b 营养成分表</td><td>标签</td><td>n1130_label_side.jpg</td><td>邮件 image9.jpeg，透视校正</td><td class="ok">不重复</td></tr>
+<tr><td>09 温馨提示</td><td>—</td><td>无图</td><td>—</td><td>—</td></tr>
+<tr><td>10 尾屏</td><td>礼盒</td><td>n1130_pack_box.jpg</td><td>邮件 image10.jpeg</td><td class="ok">不重复</td></tr>
+<tr><td>10 尾屏</td><td>真空袋</td><td>n1130_pack_bag.jpg</td><td>邮件 image8.jpeg（image7 是另一角度袋装，未用）</td><td class="ok">不重复</td></tr>
+</tbody>
+</table>
+
+<h2>每处换成了什么</h2>
+<table>
+<thead><tr><th>屏 / 位置</th><th>换成</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>01 首屏主图</td><td>仍用 image0 晾晒特写</td><td>这是最清楚的产品正面晾晒，单独保留</td></tr>
+<tr><td>02 当日鲜主图</td><td>待补拍：需要生猪腿肉实拍</td><td>不再用 image0。合格图里没有生腿肉</td></tr>
+<tr><td>03 左 手工切拌</td><td>待补拍</td><td>撤下旧长图 worker_cutting；合格图和邮件里没有切生肉、拌料</td></tr>
+<tr><td>03 右 机器灌制</td><td>待补拍</td><td>撤下旧长图 machine_filling；灌肠机仍待补拍</td></tr>
+<tr><td>04 上 晒场全景</td><td>仍用 image12 全景</td><td>与 image0 不是同一张</td></tr>
+<tr><td>04 下 近景</td><td>image12 的近处晒架裁切（n1130_yard_close.jpg）</td><td>与上方是同一原图的明显不同局部，表里标明</td></tr>
+<tr><td>05 切片</td><td>new_video.mov 第 231 帧摆盘（n1130_slices_plate.jpg）</td><td>合格视频帧，不是旧长图重排切片</td></tr>
+<tr><td>06a 两道炒菜</td><td>仍用 image4、image2</td><td>未改</td></tr>
+<tr><td>06a 清水煮成品</td><td>仍待补拍</td><td>v3 没有清水煮，只有温水浸泡。浸泡帧另发为 <a href="export/boil_frame.jpg">export/boil_frame.jpg</a>，不能当作煮熟成品</td></tr>
+<tr><td>06b 炒饭</td><td>仍用 image6</td><td>未改</td></tr>
+<tr><td>06b 蒸笼整肠</td><td>v3.mov 27.0 秒揭盖帧（n1130_steamer_v3.jpg）</td><td>三根蒸熟香肠，无字幕；原尺寸 320×568，已放大后裁切。长边不够 3000，只适合过渡</td></tr>
+<tr><td>06b 蒸笼切片</td><td>待补拍</td><td>没有无水印的蒸笼切片合格图（旧长图和邮件 image16 都不能用）</td></tr>
+<tr><td>08b 标签、10 礼盒与袋</td><td>仍用 image9、image10、image8</td><td>未改</td></tr>
+</tbody>
+</table>
+
+<h2>改前 / 改后分屏对照</h2>
+<p class="note">左为改前，右为改后。只列出有换图或改为待补拍的屏。</p>
+<div class="pair">
+  <figure><img src="export/dedup/before/detail_02_当日鲜猪腿肉.jpg" alt="改前第02屏，用了与首屏同一张晾晒图"><figcaption>改前 02：与首屏同一张 image0</figcaption></figure>
+  <figure><img src="export/dedup/after/detail_02_当日鲜猪腿肉.jpg" alt="改后第02屏，图位待补拍"><figcaption>改后 02：待补拍生猪腿肉</figcaption></figure>
+</div>
+<div class="pair">
+  <figure><img src="export/dedup/before/detail_03_手工切拌_2肥8瘦.jpg" alt="改前第03屏，用旧长图切拌和灌制"><figcaption>改前 03：旧长图裁切</figcaption></figure>
+  <figure><img src="export/dedup/after/detail_03_手工切拌_2肥8瘦.jpg" alt="改后第03屏，两处待补拍"><figcaption>改后 03：两处待补拍</figcaption></figure>
+</div>
+<div class="pair">
+  <figure><img src="export/dedup/before/detail_04_自然风干约10天.jpg" alt="改前第04屏，近景又是 image0"><figcaption>改前 04：近景又是 image0</figcaption></figure>
+  <figure><img src="export/dedup/after/detail_04_自然风干约10天.jpg" alt="改后第04屏，近景改为 image12 局部"><figcaption>改后 04：近景改为 image12 局部</figcaption></figure>
+</div>
+<div class="pair">
+  <figure><img src="export/dedup/before/detail_05_配料表.jpg" alt="改前第05屏，旧长图切片"><figcaption>改前 05：旧长图切片</figcaption></figure>
+  <figure><img src="export/dedup/after/detail_05_配料表.jpg" alt="改后第05屏，摆盘视频切片"><figcaption>改后 05：摆盘视频第 231 帧</figcaption></figure>
+</div>
+<div class="pair">
+  <figure><img src="export/dedup/before/detail_06b_吃法下.jpg" alt="改前第06b屏，旧蒸笼图"><figcaption>改前 06b：旧长图蒸笼，待补拍</figcaption></figure>
+  <figure><img src="export/dedup/after/detail_06b_吃法下.jpg" alt="改后第06b屏，左侧为 v3 蒸笼帧"><figcaption>改后 06b：左侧 v3 揭盖帧，右侧切片仍待补拍</figcaption></figure>
+</div>
+
+<h2>「手工切半」查找结果</h2>
+<p>在专用邮箱 wisdomfirst@mail.grokbot.com、项目全部素材、旧长图、视频帧里查了「切半」「手工切」「切开」。结论：</p>
+<p><strong>没有找到标题或说明写着「手工切半」的那一屏，也没有邮件正文或附件名使用这四个字。</strong> 专用邮箱里，聪伟发来的香肠相关邮件只有 2026-11-30（台北时间）中午 12:10 的「香肠设计」（17 张图）和随后 12:27、12:29 的三条视频。这封邮件没有配说明文字，附件里也没有单独的「切半」图。</p>
+<p>最接近的材料如下，都不能当作合格上架图，只记录出处：</p>
+<div class="gallery">
+  <figure>
+    <img src="export/dedup/qieban/cut_open.jpg" alt="旧长图里筷子夹着剖开的香肠截面，有水印">
+    <figcaption>切开截面（assets/img/cut_open.jpg）<br>出自旧长图「健康佳品 / 商品细节」屏，旁注「香」。有「小胖子」水印。宽约 1000 像素，不够 3000。不是邮件附件。</figcaption>
+  </figure>
+  <figure>
+    <img src="export/dedup/qieban/slice_chopsticks.jpg" alt="旧长图里筷子夹着一片香肠，有水印">
+    <figcaption>切片特写（slice_chopsticks.jpg）<br>旧长图「商品细节」屏，旁注「味」。有菱形水印。宽约 1000 像素。不是邮件附件。</figcaption>
+  </figure>
+  <figure>
+    <img src="export/dedup/qieban/slices_close.jpg" alt="旧长图摆盘切片">
+    <figcaption>摆盘切片（slices_close.jpg）<br>旧长图「商品细节」里那盘铺开的切面，第一稿和第 05 屏曾经用过。二次压缩，来自旧长图，已从第二稿撤下。</figcaption>
+  </figure>
+  <figure>
+    <img src="export/dedup/qieban/worker_cutting.jpg" alt="工人在晒架前案板上处理肉">
+    <figcaption>工人加工（worker_cutting.jpg）<br>旧长图「制作环境」屏，标题是「手工加工原材」，不是「手工切半」。长边不足 3000。画面是案板上的肉，看不清是否在切半。已从第 03 屏撤下。</figcaption>
+  </figure>
+  <figure>
+    <img src="export/dedup/qieban/v3_t30_cut.jpg" alt="视频里把蒸熟香肠切成圆片">
+    <figcaption>v3 约 30.0 秒<br>2026-11-30 12:29 邮件附件「视频.mov」（v3），把<strong>蒸熟后</strong>的香肠切成圆片，不是切生肉，也没有「手工切半」字幕。原尺寸 320×568。</figcaption>
+  </figure>
+  <figure>
+    <img src="export/dedup/qieban/plate_f0231_screen.jpg" alt="摆盘视频切片，已用到第05屏">
+    <figcaption>new_video.mov 第 231 帧摆盘<br>切好的圆片，不是「切半」过程。长边原视频 1920，不够 3000。无水印。已用于第 05 屏。</figcaption>
+  </figure>
+</div>
+<p>第一稿长图里相关用词是「手工切割」「手工切拌」「手工切肉」，没有「手工切半」。旧商业长图（work/old/old_full.jpg，790×10998）相应位置写的是「手工加工原材」。如果聪伟指的是切开截面，目前只有带水印的旧长图裁切；如果指的是工人切生肉，目前也只有这张旧的「手工加工原材」，需要补拍无水印、长边不少于 3000 的原图。</p>
+
+<h2>线上稿件</h2>
+<ul>
+  <li><a href="index.html">第二稿长图页 index.html</a></li>
+  <li><a href="export/detail_long_750w.jpg">去重后 750 宽长图</a></li>
+  <li><a href="detail/index.html">分屏目录</a>（p01–p13 各一屏）</li>
+  <li><a href="export/boil_frame.jpg">v3 14.0 秒温水浸泡帧</a>（不是清水煮）</li>
+</ul>
+</body>
+</html>

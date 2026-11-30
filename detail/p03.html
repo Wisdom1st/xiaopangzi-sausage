@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=750">
+<meta name="robots" content="noindex">
+<title>第03屏 · 配比：2肥8瘦、手工切拌（图位待补拍）</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+#s01{padding:0 0 56px;text-align:center}
+#s01 .top{padding:60px 40px 0;font-size:24px;letter-spacing:.5em;color:var(--gold);padding-left:calc(40px + .5em)}
+#s01 .t1{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-size:104px;line-height:1.15;color:#fff3da;margin-top:26px;letter-spacing:.06em;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+#s01 .t2{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-size:150px;line-height:1.1;color:var(--gold);letter-spacing:.08em;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+#s01 .rule{display:flex;align-items:center;justify-content:center;gap:18px;margin:26px 0 34px;color:var(--gold);font-size:28px;letter-spacing:.16em}
+#s01 .rule i{display:block;width:80px;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}
+#s01 .rule i:last-child{background:linear-gradient(270deg,transparent,var(--gold))}
+#s01 .hero{position:relative;margin:0}
+#s01 .hero img{width:750px}
+#s01 .hero::before{content:"";position:absolute;left:0;right:0;top:0;height:90px;background:linear-gradient(#2b1c14,rgba(43,28,20,0));z-index:1}
+#s01 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(43,28,20,0),#2b1c14);z-index:1}
+#s01 .seal{right:44px;top:34px}
+#s01 .tags3{display:flex;justify-content:center;gap:14px;margin-top:6px;padding:0 30px;flex-wrap:wrap}
+#s01 .tags3 .tag{font-size:26px;padding:10px 20px}
+#s01 .warn{margin-top:30px;font-size:22px;color:#cdb68c;letter-spacing:.06em}
+#s02 .pic{margin-top:6px}
+#s02 .seal{right:26px;top:26px}
+.bar{display:flex;height:84px;border-radius:8px;overflow:hidden;border:2px solid var(--gold2);margin-top:6px}
+.bar div{display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;letter-spacing:.2em}
+.bar .f{width:20%;background:#f4dede;color:#8a2a1a}
+.bar .m{width:80%;background:var(--red);color:#fbe9c9}
+.barlab{display:flex;justify-content:space-between;font-size:22px;color:#d8c39b;margin-top:10px;padding:0 4px}
+#s03 .row2 .pic .cap{font-size:20px}
+#s04 .seal{right:26px;top:26px}
+.ing{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.ing div{background:var(--card);color:var(--brown);border-radius:8px;border:1.5px solid #d9b873;padding:14px 4px;text-align:center;font-size:22px;font-weight:700;line-height:1.3}
+.ing .cat{grid-column:span 4;background:transparent;border:none;color:#e9d7b4;font-weight:400;font-size:23px;padding:6px 0 0;letter-spacing:.05em;text-align:left}
+.s07 .meth{background:var(--card);color:var(--brown);border-radius:12px;border:1.5px solid #d9b873;padding:20px;margin-bottom:22px}
+.s07 .meth h3{font-size:34px;color:var(--red);display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.s07 .meth h3 span{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-weight:400;display:inline-block;background:var(--red);color:#fbe9c9;font-size:34px;line-height:1;width:54px;height:54px;border-radius:6px;text-align:center;padding-top:10px}
+.s07 .meth p{font-size:24px;margin-top:12px}
+.s07 .meth .pic{padding:4px}
+.s07 .ph{height:260px}
+.steps{display:flex;gap:10px;margin:8px 0 28px}
+.steps div{flex:1;background:rgba(0,0,0,.35);border:1.5px solid var(--gold);border-radius:10px;padding:16px 12px;text-align:center;font-size:23px;line-height:1.45;color:#f5e3bd}
+.steps b{display:block;font-family:"MaShanZhengSC","NotoSerifSC",serif;font-weight:400;color:var(--gold);font-size:42px;line-height:1.1;margin-bottom:6px}
+#s09 h3,#s09b h3{font-size:36px;color:var(--red);text-align:center;letter-spacing:.3em;margin-bottom:22px;padding-left:.3em}
+table{width:100%;border-collapse:collapse;background:#fffaf0;font-size:24px;line-height:1.5}
+td,th{border:1.5px solid #d3b27a;padding:12px 14px;vertical-align:top;text-align:left}
+th{width:200px;background:#f0dfbd;font-weight:700;color:var(--red);white-space:nowrap}
+.nut th,.nut td{text-align:center;width:auto}
+.nut thead th{background:var(--red);color:#fbe9c9}
+.nut td:first-child{font-weight:700}
+.nut caption{font-size:36px;color:var(--red);font-weight:700;letter-spacing:.3em;margin:34px 0 18px;padding-left:.3em;caption-side:top}
+.nut .ft{text-align:left;font-size:22px;color:#7a5236;border:none;background:transparent;padding:10px 4px}
+#s09b .ph{height:220px;margin-top:26px}
+.tip{margin-bottom:18px}
+.tip h3{font-size:28px;color:var(--red);display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.tip h3 i{font-style:normal;flex:none;width:40px;height:40px;border-radius:50%;background:var(--red);color:#fbe9c9;text-align:center;line-height:40px;font-size:24px}
+.tip p{font-size:24px;line-height:1.65}
+.tip em{font-style:normal;font-weight:700}
+#s11{text-align:center;padding-bottom:70px}
+#s11 .t1{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-size:76px;color:#fff3da;line-height:1.2;margin:34px 0 4px}
+#s11 .t2{font-family:"MaShanZhengSC","NotoSerifSC",serif;font-size:118px;color:var(--gold);line-height:1.1}
+#s11 .pic{margin:0;text-align:left}
+#s11 .btm{margin-top:34px;font-size:24px;line-height:1.8;color:#e9d7b4}
+#s11 .btm b{color:var(--gold)}
+html,body{background:#1a120c}
+
+#s03.scr{padding-top:100px !important;padding-bottom:40px !important}
+#s03 .head{margin-bottom:50px}
+#s03 .pts{margin-top:48px;gap:28px}
+#s03 .ph{min-height:340px !important}
+#s03 .bar{margin-top:18px}
+
+
+#s03.scr{
+  min-height:1520px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-evenly;
+  padding-bottom:40px !important;
+}
+
+.nav{width:750px;margin:0 auto;padding:14px 40px 10px;background:#1a120c;color:#cdb68c;font-size:22px;line-height:1.4;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.nav a{color:#e3bd72;text-decoration:none}
+</style>
+</head>
+<body>
+<p class="nav"><a href="index.html">目录</a><span>第 03 / 13 屏</span><a href="p04.html">下一屏</a></p>
+<section class="scr dark" id="s03" data-name="03_手工切拌_2肥8瘦">
+  <div class="head">
+    <div class="tagcol"><span class="tag">手工切拌</span></div>
+    <div class="mid"><div class="eyebrow">配 比</div><h2><span class="l1">2肥8瘦</span><span class="l2">手工切拌</span></h2></div>
+    <div class="tagcol r"><span class="tag">称重配料</span><span class="tag">机器灌制</span></div>
+  </div>
+  <div class="bar"><div class="f">肥 2</div><div class="m">瘦 8</div></div>
+  <div class="barlab"><span>2成肥</span><span>8成瘦</span></div>
+  <div style="height:30px"></div>
+  <div class="row2">
+    <div class="ph" style="min-height:280px"><div class="cap" style="margin-top:0">手工切拌</div><small>待补拍，需要切肉、拌料特写</small></div>
+    <div class="ph" style="min-height:280px"><div class="cap" style="margin-top:0">机器灌制</div><small>待补拍，需要灌肠机实拍</small></div>
+  </div>
+  <div class="pts">
+    <div class="pt"><b>1</b><span>手工切拌，机器灌制。</span></div>
+    <div class="pt"><b>2</b><span>按重量称取调料，按配比拌料，肥瘦为2肥8瘦。</span></div>
+  </div>
+</section>
+</body>
+</html>
