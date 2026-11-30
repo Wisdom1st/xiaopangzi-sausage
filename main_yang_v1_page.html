@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=800">
+<meta name="robots" content="noindex">
+<title>小胖子手工香肠 · 杨博士结构 · V1</title>
+<link rel="stylesheet" href="assets/fonts/cjk-faces.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{margin:0;background:#e8f0e2}
+body{
+  font-family:"NotoSerifSC","Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;
+  -webkit-font-smoothing:antialiased;
+  width:800px;color:#1c4e32;
+}
+.page{
+  position:relative;width:800px;height:800px;
+  overflow:hidden;background:#e8f0e2;
+}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.veil{
+  position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(180deg, rgba(232,240,226,.28) 0%, rgba(40,80,52,.10) 28%,
+      rgba(40,80,52,.06) 52%, rgba(232,240,226,.20) 70%, rgba(232,240,226,.0) 78%),
+    radial-gradient(90% 70% at 50% 36%, rgba(247,243,228,.08), rgba(28,78,50,.16) 80%);
+}
+.copy{
+  position:absolute;left:36px;right:36px;top:36px;
+  z-index:3;text-align:left;
+}
+.copy h1{
+  font-family:"MaShanZhengSC","NotoSerifSC",serif;font-weight:400;
+  font-size:86px;line-height:1.12;letter-spacing:4px;
+  color:#1c4e32;
+  text-shadow:0 0 10px rgba(247,243,228,.95), 0 2px 0px rgba(247,243,228,.8);
+}
+.claim{
+  margin-top:10px;
+  display:inline-block;
+  font-family:"NotoSerifSC",serif;font-weight:700;
+  font-size:28px;letter-spacing:4px;
+  color:#1c4e32;line-height:1.3;
+  background:rgba(247,243,228,.88);
+  border:2px solid #2e7050;
+  border-radius:40px;
+  padding:6px 22px;
+}
+.plate{
+  position:absolute;
+  left:50%;bottom:78px;
+  width:520px;height:auto;
+  transform:translateX(-50%);
+  z-index:2;
+  filter:drop-shadow(0 10px 22px rgba(28,44,28,.35));
+}
+.bar{
+  position:absolute;left:0;right:0;bottom:0;height:150px;
+  z-index:4;
+  background:#2e7050;
+  color:#f7f3e4;
+  display:flex;align-items:center;justify-content:center;
+}
+.bar .wave{
+  position:absolute;left:0;right:0;top:-28px;width:100%;height:30px;
+  display:block;
+}
+.std{
+  position:relative;z-index:1;
+  font-family:"NotoSerifSC",serif;font-weight:700;
+  font-size:32px;letter-spacing:3px;
+  color:#f7f3e4;text-align:center;
+}
+</style>
+</head>
+<body>
+<article class="page" data-document-role="page">
+  <img class="bg" src="assets/yang/bg_v1_800.jpg" width="800" height="800" alt="晾晒架上悬挂的手工香肠">
+  <div class="veil" aria-hidden="true"></div>
+  <div class="copy">
+    <h1>小胖子<br>手工香肠</h1>
+    <p class="claim">只用腿肉·不加淀粉</p>
+  </div>
+  <img class="plate" src="assets/yang/plate.png" width="520" alt="黑盘上的手工香肠切片，肥瘦按实拍颜色保留">
+  <div class="bar">
+    <svg class="wave" viewBox="0 0 800 30" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M0 30 V18 Q200 -6 400 18 T800 18 V30 Z" fill="#2e7050"/>
+    </svg>
+    <p class="std">执行标准 GB2730</p>
+  </div>
+</article>
+</body>
+</html>
