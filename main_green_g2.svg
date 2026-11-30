@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<rect width="800" height="800" fill="#F3F7F0"/>
+<polygon points="0,300 260,150 0,150" fill="#D2E6C4"/>
+<polygon points="0,330 0,360 800,210 800,170" fill="#D4A24A"/>
+<polygon points="0,360 0,800 800,800 800,210" fill="#C5D9B8"/>
+<polygon points="0,330 0,360 800,210 800,170" fill="#3F8F5A"/>
+<polygon points="0,620 0,800 200,800" fill="#2C6B42"/>
+<polygon points="800,150 800,220 620,150" fill="#A8C496"/>
+<ellipse cx="400" cy="500" rx="195" ry="205" fill="#2A2A2E"/>
+<ellipse cx="400" cy="488" rx="88" ry="78" fill="#D08A7A"/>
+<text x="400" y="494" font-family="Noto Sans SC,NotoSansSC,sans-serif" font-size="20" fill="#FFF" text-anchor="middle">切片占位</text>
+<rect y="0" width="800" height="150" fill="#3F8F5A"/>
+<text x="400" y="70" font-family="Noto Sans SC,NotoSansSC,sans-serif" font-size="52" font-weight="700" fill="#FFF" text-anchor="middle">小胖子手工香肠</text>
+<rect x="130" y="98" width="540" height="44" rx="22" fill="#E8943A"/>
+<text x="400" y="129" font-family="Noto Sans SC,NotoSansSC,sans-serif" font-size="28" font-weight="700" fill="#FFF" text-anchor="middle">只用腿肉·不加淀粉</text>
+</svg>
